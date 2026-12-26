@@ -20,5 +20,5 @@ Managed SaaS, because many universities need help running software more than the
 ## Community trust
 - Core tracking stays free and open.
 - Decisions are made openly.
-- Follow the Nigeria Data Protection Act 2023.
+- Follow the Nigeria Data Protection Act 2024.
 - Track shuttles, not students.
