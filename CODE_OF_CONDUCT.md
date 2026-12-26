@@ -16,7 +16,7 @@ Everyone is welcome here and will be treated without harassment.
 - Share someone's private information without permission
 
 ## Reporting
-Email: YOUR-EMAIL-HERE
+Email: balogunbtugt662@st.futminna.edu.ng
 
 ## Enforcement
 1. Correction
